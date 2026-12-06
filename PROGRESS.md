@@ -4,3 +4,4 @@
 | 06/12 | Two Sum | Arrays & Strings | Easy | Solved | 10 min |
 | 06/12 | Reverse a String | Arrays & Strings | Easy | Solved | 8 min |
 | 06/12 | Valid Anagram | Arrays & Strings | Easy | Solved | 8 min |
+| 07/12 | Best Time to Buy and Sell Stock | Arrays & Strings | Easy | Solved | 10 min |
