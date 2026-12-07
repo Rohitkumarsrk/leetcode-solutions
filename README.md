@@ -3,7 +3,7 @@
 - **Name:** S Rohit Kumar
 - **Roll Number:** R25EF226
 
-Personal LeetCode practice log — part of B25GE0101 portfolio
+Personal LeetCode practice log — part of B25GE0101 portfolio building
 
 ## Table of Contents
 - [Arrays & Strings](./arrays-strings/)
