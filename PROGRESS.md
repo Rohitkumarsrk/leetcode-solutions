@@ -8,3 +8,4 @@
 | 07/12 | Longest Common Prefix | Arrays & Strings | Easy | Solved | 12 min |
 | 07/12 | Binary Search | Basic Algorithms | Easy | Solved | 8 min |
 | 07/12 | Move Zeroes | Basic Algorithms | Easy | Solved | 10 min |
+| 07/12 | Valid Parentheses | Stacks | Easy | Solved | 12 min |
